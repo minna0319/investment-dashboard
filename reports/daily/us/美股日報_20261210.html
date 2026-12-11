@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>美股日報 — 2026-12-10（週四）</title>
+<style>
+
+:root{--bg:#0f1117;--surface:#1a1d27;--surface2:#232735;--border:#2d3348;--text:#e4e6f0;--text2:#9499b3;--accent:#6c7cff;--green:#34d399;--yellow:#fbbf24;--red:#f87171;--orange:#fb923c;--blue:#60a5fa;--gray2:#6b7280}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans TC",sans-serif;background:var(--bg);color:var(--text);line-height:1.7;padding:56px 16px 24px;max-width:900px;margin:0 auto}
+
+.top-nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--surface);border-bottom:1px solid var(--border);height:40px;display:flex;align-items:center;justify-content:center}
+.nav-inner{display:flex;gap:4px;align-items:center;max-width:900px;width:100%;padding:0 16px;flex-wrap:wrap}
+.top-nav a{color:var(--text2);text-decoration:none;font-size:0.82rem;font-weight:500;padding:6px 14px;border-radius:6px;transition:background 0.2s,color 0.2s;white-space:nowrap}
+.top-nav a:hover{background:var(--surface2);color:var(--text)}
+.top-nav a.nav-active{background:rgba(108,124,255,0.15);color:var(--accent);font-weight:600}
+
+.report-header{text-align:center;padding:20px 0 12px;border-bottom:1px solid var(--border);margin-bottom:20px}
+.report-header h1{font-size:1.4rem;font-weight:700;background:linear-gradient(135deg,var(--accent),var(--green));-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1.4}
+.report-meta{color:var(--text2);font-size:0.78rem;margin-top:4px}
+.report-body h2{font-size:1.15rem;font-weight:700;color:var(--accent);margin:24px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--border)}
+.report-body h3{font-size:1rem;font-weight:600;color:var(--text);margin:18px 0 8px}
+.report-body h4{font-size:0.9rem;font-weight:600;color:var(--text2);margin:14px 0 6px}
+.report-body p{margin:8px 0;font-size:0.88rem;color:var(--text)}
+.report-body strong{color:var(--text);font-weight:600}
+.report-body a{color:var(--accent);text-decoration:none}
+.report-body a:hover{text-decoration:underline}
+.report-body ul,.report-body ol{margin:8px 0 8px 20px;font-size:0.88rem}
+.report-body li{margin:3px 0;color:var(--text)}
+.report-body blockquote{border-left:3px solid var(--accent);padding:8px 14px;margin:10px 0;background:var(--surface);border-radius:0 8px 8px 0;color:var(--text2);font-size:0.85rem}
+.report-body code{background:var(--surface2);padding:1px 5px;border-radius:4px;font-size:0.82rem;color:var(--yellow);font-family:"SF Mono",Monaco,Consolas,monospace}
+.report-body hr{border:none;border-top:1px solid var(--border);margin:16px 0}
+.report-body table{width:100%;border-collapse:collapse;margin:12px 0;font-size:0.82rem}
+.report-body thead{background:var(--surface2)}
+.report-body th{padding:8px 10px;text-align:left;font-weight:600;color:var(--text);border-bottom:2px solid var(--border);white-space:nowrap}
+.report-body td{padding:6px 10px;border-bottom:1px solid var(--border);color:var(--text)}
+.report-body tr:hover{background:rgba(108,124,255,0.04)}
+.report-body .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+
+</style>
+</head>
+<body>
+<nav class="top-nav">
+  <div class="nav-inner">
+    <a href="../../../index.html">首頁</a><a href="../../../dashboard.html">儀表板</a><a href="../../../cards.html">決策卡</a><a href="../../../reports/index.html" class="nav-active">報告庫</a><a href="../../../timeline.html">時間表</a>
+  </div>
+</nav>
+<div class="report-header">
+<h1>美股日報 — 2026-12-10（週四）</h1>
+</div>
+<div class="report-body">
+<h1>美股日報 — 2026-12-10（週四）</h1>
+<blockquote>⚠️ 12/7–12/9 三個交易日沒有美股日報（12/5 之後的上一份是 20261204）。FOMC 與博通財報的結果，以本份補記為準。</blockquote>
+<h2>大盤</h2>
+<div class="table-wrap"><table><thead><tr><th>指數</th><th>收盤</th><th>漲跌</th><th>漲跌幅</th></tr></thead><tbody><tr><td>道瓊工業</td><td><strong>49,148.59</strong></td><td><strong>-1,586.58</strong></td><td><strong>-3.13%</strong></td></tr><tr><td>S&P 500</td><td><strong>7,046.57</strong></td><td>-211.50</td><td><strong>-2.91%</strong></td></tr><tr><td>納斯達克</td><td><strong>23,334.34</strong></td><td>-729.04</td><td><strong>-3.03%</strong></td></tr><tr><td>Russell 2000</td><td>2,653.03</td><td>-81.83</td><td>-2.99%</td></tr><tr><td>費半（SOX）</td><td><strong>8,794.95</strong></td><td>-433.19</td><td><strong>-4.69%</strong></td></tr></tbody></table></div>
+<blockquote>收盤：<code>us_market_api.py --save</code>（Yahoo）與 Yahoo 日線一致；漲跌為「12/10 收盤 vs 12/9 收盤」自算（API 自帶的前收盤價仍不準，例：費半寫 -4.72%）。</blockquote>
+<ul><li><strong>VIX 恐慌指數</strong>：🔴 <strong>26.23（+5.50，+26.53%）</strong>，盤中高 26.53——<strong>收在 25–30「觀望區」</strong>（12/9 為 20.73）</li><li><strong>成交量</strong>：Yahoo 顯示的量為未結算初步值 → ❌ 未取得</li><li><strong>一句話</strong>：<strong>FOMC 升息後第一份 CPI＋AI 資料中心喊停的消息，美股全面重挫——四大指數都跌約 3%、11 大類股全部收黑，VIX 跳到 26.23 進觀望區。</strong> S&P 500 跌到 7,046.57，離 200 日線約 -4.4%；費半一週跌約 12%。CNBC 把原因並列為三件：AI 交易受挫、通膨頑強、Fed 偏鷹（二手，沒說哪個比重大）。持倉 NVDA -5.46% 收 $125.57；AVGO 財報後逆勢 +1.99%。</li></ul>
+<h2>類股表現</h2>
+<blockquote>資料來源：S&P 11 大類股 ETF，Yahoo 報價（12/10 正式盤收盤 vs 12/9 收盤）。</blockquote>
+<div class="table-wrap"><table><thead><tr><th>排名</th><th>相對抗跌</th><th>跌幅</th><th>最弱類股</th><th>跌幅</th></tr></thead><tbody><tr><td>1</td><td>必需消費（XLP）</td><td>-1.62%</td><td>科技（XLK）</td><td><strong>-4.15%</strong></td></tr><tr><td>2</td><td>通訊服務（XLC）</td><td>-1.63%</td><td>原物料（XLB）</td><td><strong>-3.92%</strong></td></tr><tr><td>3</td><td>能源（XLE）</td><td>-1.64%</td><td>工業（XLI）</td><td><strong>-3.63%</strong></td></tr></tbody></table></div>
+<ul><li>其餘：房地產（XLRE）-1.88%、公用事業（XLU）-1.92%、非必需消費（XLY）-2.01%、醫療保健（XLV）-2.27%、金融（XLF）-2.72%</li><li><strong>類股輪動觀察</strong>：<strong>0 紅 11 黑，沒有地方躲</strong>。跟 12/4 不一樣——12/4 是只殺科技、防禦股還漲 1%；這次連防禦股都跌 1.6% 以上，是全面降低持股，不是換股（推論）。最弱的三個是科技、原物料、工業：都跟 AI 資料中心建設有關（晶片、電力設備、建材），和「資料中心暫停」的消息方向一致（推論）。金融 -2.72% 也偏弱，升息加上景氣疑慮，對銀行不是好消息（推論）。</li></ul>
+<h2>重點個股</h2>
+<div class="table-wrap"><table><thead><tr><th>個股</th><th>收盤</th><th>漲跌幅</th><th>備註</th></tr></thead><tbody><tr><td><strong>NVDA（持倉）</strong></td><td><strong>$125.57</strong></td><td><strong>-5.46%</strong></td><td>盤中低 $125.08；停損 $150（週收盤）下方約 -16%。12/4 已提交 NT 10-Q（延後申報通知），並說過去三項內控結論「不應再被依賴」（247wallst、TheNextWeb，二手）；<strong>延長期限到期後是否已申報 ❌ 未取得</strong>。盤後 $125.15</td></tr><tr><td><strong>AVGO（持倉第一筆）</strong></td><td><strong>$322.66</strong></td><td><strong>+1.99%</strong></td><td>12/9 盤後財報（SEC 8-K 一手）：FQ4 營收 354.4 億美元（年增 97%）、AI 半導體營收 223 億美元（年增 245%）、FQ1 指引營收約 387 億／AI 約 260 億。<strong>12/10 開高到 $345.70 後一路賣回</strong>，仍低於 $340（MA50 版停損）-5.1%、$280 長線版上方 +15.2%；盤後 $319.50</td></tr><tr><td><strong>MSFT（持倉）</strong></td><td>$441.60</td><td>-3.56%</td><td>停損 $355（週收盤）上方 +24.4%；盤後 $440.02</td></tr><tr><td>TSM（台積電 ADR）</td><td>$324.26</td><td>-4.73%</td><td>12/10 ADR 除息，漲跌以除息參考價 $340.37 計（未調整為 -5.03%）。換算約 2,143 元，比台積電 12/10 收 2,110 高約 1.6%（自算：USD/TWD 33.04、1 ADR＝5 股）；盤後 $322.25</td></tr><tr><td>AMD／INTC／MU</td><td>$407.45／$53.28／$709.77</td><td>-6.94%／-7.42%／-3.97%</td><td>半導體把 12/9 的反彈全吐回（12/9 費半 +3.34%）</td></tr><tr><td>DELL</td><td>$329.99</td><td>-6.79%</td><td><strong>盤後再 -5.15%（$313.00）</strong>，原因 ❌ 未取得</td></tr><tr><td>BE／ASTS／LITE／MRVL</td><td>$180.31／$24.93／$552.60／$145.17</td><td>-6.86%／-7.39%／-5.15%／-5.66%</td><td>AI 電力、光通訊、太空股跟殺；個股原因 ❌ 未取得</td></tr><tr><td>META／TSLA</td><td>$649.34／$347.87</td><td><strong>-0.28%／-0.33%</strong></td><td>今天最抗跌的大型股，原因 ❌ 未取得</td></tr><tr><td>PL</td><td>$12.36</td><td>+4.57%</td><td>逆勢收紅，但<strong>盤後 -16.75%（$10.29）</strong>，原因 ❌ 未取得</td></tr></tbody></table></div>
+<blockquote>個股收盤：Yahoo 正式盤報價（regularMarketPrice）；漲跌以 Yahoo 日線 12/9 收盤自算。⚠️ API 的個股前收盤價失真（例：NVDA 寫前收 $136.90、-8.28%，實際 12/9 收 $132.82、-5.46%；CNBC 寫「跌超過 5%」，與自算一致）。盤後價為 Yahoo 延長盤 19:55（美東）報價，非正式收盤。</blockquote>
+<h2>觀察清單技術掃描</h2>
+<blockquote>資料來源：<code>watchlist_scanner.py --market us</code>（台灣 12/11 09:5x 執行）。⚠️ Yahoo 12/10 日線尚未結算，<strong>掃描器讀到的是 12/9 收盤</strong>；下表「收盤／距離」已改用 12/10 收盤自算，評分與指標仍是 12/9 版。</blockquote>
+<div class="table-wrap"><table><thead><tr><th>信號</th><th>標的</th><th>12/10 收盤</th><th>進場區</th><th>距離</th><th>評分（12/9）</th><th>備註</th></tr></thead><tbody><tr><td>⚪</td><td><strong>AVGO</strong></td><td>$322.66</td><td>360-380</td><td><strong>-10.4%</strong></td><td>-3.5</td><td>KD 死叉、MACD 柱負、均線空頭排列；第一筆停損已破</td></tr><tr><td>⚪</td><td>GOOGL</td><td>$271.98</td><td>約 320（待重評）</td><td>-15.0%</td><td>-0.5</td><td>KD 死叉</td></tr><tr><td>⚪</td><td>RKLB</td><td>$56.67</td><td>68-75</td><td>-16.7%</td><td>1</td><td>—</td></tr><tr><td>⚪</td><td>CRWD</td><td>$234.57</td><td>約 330（卡片舊值）</td><td>-28.9%</td><td>1</td><td>—</td></tr><tr><td>⚪</td><td>PLTR</td><td>$180.87</td><td>128-140</td><td>+29.2%（高於上緣）</td><td>1</td><td>—</td></tr><tr><td>⚪</td><td>ASTS／PL</td><td>$24.93／$12.36</td><td>約 75／34-37</td><td>-66.8%／-63.6%</td><td>-1.5／1.5</td><td>均線空頭排列；PL 盤後 -16.75%</td></tr><tr><td>⚪</td><td>其餘 13 檔</td><td>—</td><td>—</td><td>全部遠高於進場區（+34% 以上）</td><td>-3.5～1.5</td><td>10 檔 KD 死叉（META、NET 為高檔死叉）；CEG、AXTI 均線空頭排列</td></tr></tbody></table></div>
+<ul><li>🔴 強烈關注（≥5 分）/ 🟡 值得關注（≥3 分）/ ⚪ 繼續等待</li><li><strong>掃描摘要</strong>：<strong>🔴 0、🟡 0，20 檔全部 ⚪</strong>。而且 VIX 已進觀望區，就算有合格標的也暫停新進場。</li></ul>
+<h2>總經與政策</h2>
+<ul><li><strong>12/9 FOMC（聯準會官網，一手，經摘要）</strong>：</li><li><strong>升息 1 碼到 4.00%–4.25%，12 比 0 全票通過</strong>；聲明稱經濟擴張強勁、通膨仍高</li><li>點陣圖中位數：2026 年底 4.1%、<strong>2027 年底 4.6%（9 月預測 4.1%）</strong>＝明年還要再升約 2 碼；2028 年 4.1%</li><li>2026 GDP 預測上修到 2.9%（9 月 2.3%）；核心 PCE 2026 年 3.3%、2027 年 2.7%</li><li>主席 Warsh 記者會內容 ❌ 未取得</li><li><strong>11 月 CPI（美國勞工統計局，一手，經摘要）</strong>：</li><li>總體 CPI 月增 <strong>-0.1%</strong>、年增 <strong>3.7%</strong>；核心 CPI 月增 <strong>0.2%</strong>、年增 <strong>2.9%</strong></li><li>預期（Kiplinger 預覽，二手）與實際完全相同＝<strong>符合預期，不是意外</strong></li><li>解讀：數字沒有嚇人，但年增 3.7% 仍高，等於替 Fed「明年再升 2 碼」背書，市場找不到降息的理由（推論）</li><li><strong>AI 資料中心喊停（CNBC，二手、單一來源）</strong>：CNBC 稱 NVDA 投資的 Nscale 暫停一個與 Anthropic 相關的資料中心建設，是當天拋售主因之一；Nebius 跌近 10%、Corning -6%。<strong>這則消息找不到第二個來源佐證，待驗證</strong></li><li><strong>川普批 Fed</strong>：在 Truth Social 稱 Fed 升息「INSANE（瘋了）」（CNBC 轉述，二手）</li><li><strong>NVDA 季報</strong>：12/4 已提交 NT 10-Q；董事會獨立調查（11/8 起）仍沒結論；<strong>最新是否已申報 ❌ 未取得</strong>（要看 SEC EDGAR）</li><li><strong>地緣/政治</strong>：重大事件 ❌ 未取得</li></ul>
+<h2>債匯商品</h2>
+<div class="table-wrap"><table><thead><tr><th>指標</th><th>12/10 美盤</th><th>漲跌幅（對 12/9）</th><th>亞盤即時（台灣 09:32）</th><th>趨勢</th></tr></thead><tbody><tr><td>10 年期公債殖利率</td><td>4.93%</td><td>約 -1bp</td><td>—</td><td>—</td></tr><tr><td>5 年期公債殖利率</td><td>4.78%</td><td>持平</td><td>—</td><td>—</td></tr><tr><td>美元指數（DXY）</td><td><strong>105.61</strong></td><td><strong>+0.92%</strong></td><td>105.62</td><td>→</td></tr><tr><td>原油（WTI）</td><td>$80.85</td><td>-1.41%</td><td>$81.00</td><td>↑（小）</td></tr><tr><td>黃金</td><td><strong>$3,693.9</strong></td><td><strong>-2.84%</strong></td><td>$3,695.7</td><td>→</td></tr><tr><td>BTC</td><td><strong>$47,192</strong></td><td><strong>-6.4%</strong></td><td>$47,146（台灣 09:42）</td><td>→</td></tr></tbody></table></div>
+<blockquote>殖利率：<code>us_market_api.py</code>（Yahoo）。<strong>DXY／WTI／黃金改用 Yahoo 日線 12/10 收盤</strong>：API 的「美盤結算」欄位這次填的是 12/9 的值、方向全部相反（寫黃金 $3,818.8 +3.52%、DXY 104.70 -0.86%、WTI $82.10 +1.61%），「亞盤即時」欄位反而是 12/10 收盤——欄位失真已延續多個交易日，需修 script。黃金、原油為期貨近月，交易所官方結算價 ❌ 未取得。BTC 為 Yahoo 日線（UTC 日切）。USD/TWD 33.04（亞盤 33.08）。</blockquote>
+<ul><li><strong>跨市場解讀</strong>：<strong>股票、黃金、比特幣一起跌，只有美元漲</strong>——這是「全部換成現金（美元）」的走法，不是一般的避險（一般避險黃金會漲）（推論）。殖利率幾乎不動，表示債市沒有恐慌，而是 Fed「明年還要升」的預期壓住了降息想像（推論）。台幣跟著小貶到 33.08。</li></ul>
+<h2>盤後異動</h2>
+<div class="table-wrap"><table><thead><tr><th>個股</th><th>盤後漲跌幅</th><th>原因</th></tr></thead><tbody><tr><td><strong>PL</strong></td><td><strong>-16.75%（$10.29）</strong></td><td>❌ 未取得（觀察清單標的）</td></tr><tr><td>DELL</td><td>-5.15%（$313.00）</td><td>❌ 未取得</td></tr><tr><td>CRWV</td><td>-2.05%（$43.03）</td><td>❌ 未取得</td></tr><tr><td>ORCL</td><td>-1.22%（$95.58）</td><td>—</td></tr><tr><td>AVGO（持倉）</td><td>-0.98%（$319.50）</td><td>—</td></tr><tr><td>NVDA（持倉）</td><td>-0.33%（$125.15）</td><td>—</td></tr></tbody></table></div>
+<blockquote>盤後價：Yahoo 延長盤報價（美東 19:55），非正式收盤；漲跌幅以正式盤收盤自算。12/10 盤後重要財報 ❌ 未找到。ES 期貨（S&P 500 期貨）台灣 09:32 約 7,033，跟現貨收盤差不多（Yahoo）。</blockquote>
+<h2>近期提醒</h2>
+<ul><li><strong>本週與下週關注（美東時間）</strong>：</li><li><strong>12/11（五）</strong>：NVDA 週收盤＝停損判定日（$150）</li><li><strong>12/14（一）盤後 Oracle 財報</strong>（Oracle 官方公告）</li><li><strong>12/15（二）11 月 PPI</strong>（美國勞工統計局時程）</li><li><strong>12/17（四）盤後 Micron 財報</strong>（finviz 轉公司公告，二手）；同日進出口物價</li><li><strong>12/17–12/18 日本央行（BOJ）會議</strong>（日本央行官網）</li><li>NVDA 10-Q 何時申報、董事會調查結論</li><li><strong>技術觀察</strong>（Yahoo 日線自算，均線含今日）：</li><li><strong>S&P 500 7,046.57：200 日線約 7,373 下方 -4.4%、20 日線約 7,294 下方 -3.4%</strong>；50 日線約 7,522；盤中低 7,038.67。離 10/6 高點 7,818.93 約 -9.9%。下一個參考：7,000 整數關 → 11/20 收盤 6,910.39 → 11/25 盤中低約 6,970 已在中間</li><li>道瓊 49,148.59：200 日線約 50,833 下方 -3.3%，跌破 5 萬</li><li>Nasdaq 23,334.34：20 日線約 24,199 下方 -3.6%；200 日線約 25,240 下方 -7.6%</li><li><strong>費半 8,794.95：20 日線約 9,402 下方 -6.5%</strong>；離 11/25 收盤 8,774.86 只差 0.2%，再下面是 11/20 收盤 8,408.59</li></ul>
+<h2>台股盤前影響（12/11 週五）</h2>
+<blockquote>台股價格為 12/10 收盤（台股日報 20261210）：加權 38,880.12（+0.64%）、台積電 2,110（除息日）。日報產出時台股已開盤（09:00），以下作盤中參考；今天台股實際走勢以 12/11 台股日報為準。日經 225 台灣 10:27 約 57,946（API 寫 -3.17%，即時值）。</blockquote>
+<h3>持倉預判</h3>
+<div class="table-wrap"><table><thead><tr><th>標的</th><th>影響方向</th><th>觀察重點</th></tr></thead><tbody><tr><td>2330 台積電</td><td><strong>偏空</strong></td><td>ADR -4.73%（以除息參考價計），換算約 2,143 元，只比 12/10 收盤高約 1.6%；費半 -4.69%。停損 1,729（年線）很遠</td></tr><tr><td>2449 京元電子、6239 力成、2303 聯電</td><td><strong>偏空</strong></td><td>費半 -4.69%、AMD -6.9%、INTC -7.4%；京元有 NVDA 測試訂單，NVDA 續弱直接影響（推論）。停損線（京元 MA120、力成 MA60、聯電 100）以 12/11 台股日報為準</td></tr><tr><td>2382 廣達、3017 奇鋐</td><td><strong>偏空</strong></td><td>「資料中心暫停」（二手）＋DELL -6.8%、盤後再 -5.2%，是 AI 伺服器鏈的直接利空；廣達停損 317（季線週收盤，<strong>今天是週收盤</strong>）、奇鋐季線約 2,528</td></tr><tr><td>2327 國巨</td><td>偏空</td><td>跟 AI 硬體情緒；硬停損 265</td></tr><tr><td>1503 士電</td><td>偏空</td><td>AI 電力股重挫（BE -6.9%、CEG -3.8%、VST -4.0%）；警戒線 181</td></tr><tr><td>0050、006208（市值型 ETF）</td><td>偏空</td><td>跟台積電走</td></tr><tr><td>0056、00878、00919（高股息 ETF）</td><td>中性偏空</td><td>美國防禦股這次也跌 1.6% 以上，沒有避風港</td></tr><tr><td>2886 兆豐金</td><td>中性偏空</td><td>美國金融類股 -2.72%</td></tr><tr><td>6757 台灣虎航</td><td>中性</td><td>WTI 跌到 $80.85，但市場氣氛差</td></tr><tr><td>1432 大魯閣、3293 鈊象</td><td>中性</td><td>與美股連動度低</td></tr><tr><td><strong>NVDA（美股持倉）</strong></td><td>🔴 <strong>$125.57，停損 $150 下方約 -16%</strong></td><td><strong>今晚（12/11）就是週收盤</strong>，幾乎確定第三次收在停損下方；12/4 第二次觸發仍未拍板，10-Q 申報狀態不明</td></tr><tr><td><strong>AVGO（美股持倉第一筆）</strong></td><td>🔴 $322.66，仍低於 $340（MA50 版）</td><td>財報數字很強，但股價開高 $345.70 後被賣回，<strong>市場不買單</strong>（推論）；$280 長線版上方 +15.2%。停損版本仍待拍板</td></tr><tr><td>MSFT（美股持倉）</td><td>偏空</td><td>$441.60（-3.56%），停損 $355 上方 +24.4%</td></tr></tbody></table></div>
+<h3>進場機會掃描</h3>
+<div class="table-wrap"><table><thead><tr><th>標的</th><th>目前狀況</th><th>進場條件</th><th>判斷</th></tr></thead><tbody><tr><td><strong>VIX 規則</strong></td><td>🔴 <strong>26.23，進入 25–30 觀望區</strong></td><td>觀望區＝暫停新進場、已持有不動</td><td>❌ <strong>暫停新進場</strong></td></tr><tr><td>AVGO 第二筆</td><td>$322.66，離 360-380 -10.4%</td><td>停損未破才加碼</td><td>❌ 第一筆停損已破</td></tr><tr><td>美股其餘 19 檔</td><td>掃描 0 🔴、0 🟡</td><td>區內＋動能</td><td>❌ 沒有合格標的</td></tr><tr><td>大盤 ETF（0050／VOO）</td><td>VIX 26.23</td><td>VIX > 40 才分批</td><td>❌</td></tr><tr><td>台股：T7 力積電、T8 鴻海、T10 聯合再生</td><td>12/10 都在進場區下方（差 2.1%／7.4%／10.0%）、評分低</td><td>區內＋動能</td><td>❌ VIX 觀望區，暫停</td></tr></tbody></table></div>
+<p><strong>今天無進場機會：VIX 進觀望區，規則上暫停新進場。</strong></p>
+<h3>今天該做什麼</h3>
+<ul><li>🔴 <strong>NVDA：今晚週收盤幾乎確定第三次低於 $150</strong>（12/10 收 $125.57）。11/20、12/4 兩次觸發都還沒結論，加上季報延後、內控結論作廢——<strong>這週請 Minna 拍板：照紀律出場，或續抱並重設停損</strong></li><li>🔴 <strong>AVGO：財報已過、股價仍在 $340 下方</strong>。原定「財報前拍板停損版本」已過期限，<strong>請決定用 $340 版（＝已觸發）還是 $280 長線版</strong></li><li>❌ <strong>不新進場、不攤平</strong>：VIX 26.23 進觀望區，照規則暫停新進場，已持有的不動（除了上面兩個停損決定）</li><li>👀 <strong>台股今天</strong>：費半 -4.69%、台積電 ADR 換算只比 12/10 收盤高約 1.6%，AI 硬體與伺服器鏈開盤偏弱；看 12/8 盤中低 38,243.98 與 11/25 收盤 38,195.43 守不守得住。<strong>廣達今天是週收盤，注意 317</strong></li><li>👀 <strong>VIX</strong>：回到 25 以下才恢復正常執行；若升破 30 進恐慌觀察窗口（可用 ≤5% 資金試合格標的）</li></ul>
+<hr>
+<blockquote>免責聲明：以上內容僅為公開資訊整理，不構成投資建議。投資有風險，請依個人財務狀況自行判斷。</blockquote>
+<p><strong>資料來源</strong></p>
+<ul><li>指數、VIX、殖利率：<code>us_market_api.py --save</code> 輸出 <code>us_market_20261211.json</code>（Yahoo Finance，台灣 12/11 09:40 抓取）；漲跌以 Yahoo 日線 12/9 收盤自算</li><li>個股、類股 ETF：Yahoo 正式盤報價（regularMarketPrice）＋日線前收；DXY／WTI／黃金／BTC、均線：Yahoo 日線；盤後與亞盤即時：Yahoo 延長盤／1 分鐘線</li><li>技術掃描：<code>watchlist_scanner.py --market us</code>（12/11 09:5x，讀到 12/9 收盤）</li><li>盤勢原因、Nscale、川普、Nebius／Corning（二手）：<a href="https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html" target="_blank" rel="noopener">CNBC 12/10 盤勢直播</a></li><li>FOMC（一手）：<a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">聯準會聲明</a>、<a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm" target="_blank" rel="noopener">經濟預測</a></li><li>CPI（一手）：<a href="https://www.bls.gov/news.release/cpi.nr0.htm" target="_blank" rel="noopener">美國勞工統計局 CPI</a>；預期（二手）：Kiplinger 預覽</li><li>AVGO 財報（一手）：<a href="https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm" target="_blank" rel="noopener">SEC 8-K 附件</a></li><li>NVDA NT 10-Q（二手）：<a href="https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/" target="_blank" rel="noopener">247wallst</a>、<a href="https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation" target="_blank" rel="noopener">TheNextWeb</a></li><li>下週行事曆：<a href="https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/" target="_blank" rel="noopener">Oracle 公告</a>、<a href="https://www.bls.gov/schedule/news_release/" target="_blank" rel="noopener">美國勞工統計局時程</a>、<a href="https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026" target="_blank" rel="noopener">Micron（finviz）</a>、<a href="https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm" target="_blank" rel="noopener">日本央行</a></li><li>台股 12/10 收盤：台股日報 20261210；停損線與進場區：<code>stock_cards.json</code>、預測追蹤記錄</li></ul>
+<h2>數據審核（data-audit）</h2>
+<p>📋 用不同抓取路徑獨立重抓（Investing.com、stockanalysis.com、CNBC，皆 WebFetch）：✅ 通過 9 項／⚠️ 3 項／❌ 0</p>
+<ol><li>道瓊：日報 49,148.59（-1,586.58，-3.13%）／Investing 49,148.59（-1,586.58，-3.13%）；CNBC「跌近 1,600 點、3.1%」→ ✅</li><li>S&P 500：日報 7,046.57（-211.50）／Investing 7,046.57（-211.50，-2.91%）→ ✅</li><li>Nasdaq：日報 23,334.34（-3.03%）／CNBC「跌 3%」→ ⚠️ 只驗到漲跌幅，收盤點位第二來源抓不到</li><li>VIX：日報 26.23（+5.50）／Investing 26.23（+5.50，+26.53%）→ ✅</li><li>10Y 殖利率：日報 4.93%（約 -1bp）／Investing 4.894%（-0.87%，約 -4bp）→ ⚠️ 差約 3.6bp、方向一致（都是小降）。Yahoo 與 Investing 收盤時點不同，未修正</li><li>類股排名：前 3 XLP -1.62%／XLC -1.63%／XLE -1.64%、後 3 XLK -4.15%／XLB -3.92%／XLI -3.63%，stockanalysis 六檔完全一致 → ✅</li><li>費半：日報 8,794.95（-4.69%）／Investing 8,794.9（-4.69%）→ ✅</li><li>NVDA：$125.57（-5.46%）、盤後 $125.15／stockanalysis 完全一致 → ✅</li><li>AVGO：$322.66（+1.99%）、盤後 $319.50 → ✅ 完全一致</li><li>MSFT：$441.60（-3.56%）、盤後 $440.02 → ✅ 完全一致</li><li>黃金：日報 $3,693.9（-2.84%）／Investing 歷史表 $3,687.32（-3.01%），但該列資料本身矛盾（開盤高於最高價）→ ⚠️ <strong>方向一致（下跌），確認 API 寫的 +3.52% 是錯的</strong>；精確數字未定</li></ol>
+</div>
+</body>
+</html>
